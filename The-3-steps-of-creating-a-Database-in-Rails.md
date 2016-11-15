@@ -14,7 +14,7 @@ _There is no need to create ID's , as they are automatically generated for the p
 
 ## Step 3 : Migrate your Database
 
-To actually "apply" your Database to the programm, you are going to have to migrate it into the 'db' folder.
+To actually "apply" your Database to the program, you are going to have to migrate it into the 'db' folder.
 Use the following command to do so.
 
 `$ rake db:migrate`
