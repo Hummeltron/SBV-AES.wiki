@@ -6,7 +6,7 @@ Open the Command prompt and CD to your project just like in the following exampl
 
 ## Step 2 : Create your Database
 
-Rails has the excellent method of _scaffolding_ , creating a model, view and controller for just by typing the following lines
+Rails has the excellent method of _scaffolding_ , creating a model just by typing the following lines
 
 `$ rails generate scaffold <TABLE> <COLUMN:DATATYPE> , <COLUMN:DATATYPE>`
 
