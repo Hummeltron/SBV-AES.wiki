@@ -2,7 +2,7 @@
 
 Open the Command prompt and CD to your project just like in the following example
 
-`cd D:\SBV-AES\bin`
+`cd C:\Users\test\Documents\SBV-AES`
 
 ## Step 2 : Create your Database
 
