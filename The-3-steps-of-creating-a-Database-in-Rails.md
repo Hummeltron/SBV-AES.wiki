@@ -17,5 +17,5 @@ _There is no need to create ID's , as they are automatically generated for the p
 To actually "apply" your Database to the programm, you are going to have to migrate it into the 'db' folder.
 Use the following command to do so.
 
-`$ rails db:migrate`
+`$ rake db:migrate`
 
