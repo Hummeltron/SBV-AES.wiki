@@ -1,3 +1,5 @@
+(expecting your db has been set up)
+
 ##  Step 1 : Locate your Project
 
 Open the Command prompt and CD to your project just like in the following example
