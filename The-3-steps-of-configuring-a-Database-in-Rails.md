@@ -1,4 +1,4 @@
-(expecting your db has been set up)
+(expecting ruby and the rails gem have been installed)
 
 ##  Step 1 : Locate your Project
 
